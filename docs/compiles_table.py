@@ -214,6 +214,8 @@ def load_csv(file):
 def merge_tables(old, new):
     from copy import deepcopy
 
+import utils.transport
+import utils.session
     tmp = deepcopy(old)
     tmp.update(deepcopy(new))
     return tmp
